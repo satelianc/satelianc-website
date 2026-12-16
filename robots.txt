@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://satelianc.github.io/satelianc-website/sitemap.xml
